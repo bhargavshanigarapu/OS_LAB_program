@@ -1,0 +1,27 @@
+1A. File and directory navigation
+mkdir -p ~/os-lab/s1
+cd ~/os-lab/s1
+pwd
+mkdir notes backup
+cd notes
+pwd
+cd ..
+ls
+cd /
+pwd
+cd ~/os-lab/s1
+
+1B. Everyday commands
+date
+cal
+who
+whoami
+echo "Hello OS"
+clear
+history
+wc -l notes/report.txt
+sort notes/report.txt
+grep -n Shell notes/report.txt
+find . -name "*.txt"
+Try each command in the table inside ~/os-lab/s1. Commands that produce no visible output are usually successful if they return exit status 0.
+who lists recorded login sessions; whoami identifies the effective account. grep searches file contents; find searches directory entries. history and clear do not delete ordinary files.
